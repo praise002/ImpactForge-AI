@@ -1,7 +1,7 @@
 # ImpactForge AI
 
 > **Challenge:** Finding and Converting the Right Clients
-> **Partner:** BLEN Consult
+> **First-choice brief:** BLEN Consult - Awaiting official assignment.
 
 ---
 
